@@ -411,9 +411,9 @@ ninja.data = [{
           description: "Modeling indoor behaviors of people using deep-RL and simulating virus transmissions to evaluate health interventions",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_modeling_indoor_behaviors/";
-            },},{id: "projects-implementing-an-adaptive-qa-assessment-by-combining-structured-models-and-llms",
-          title: 'Implementing an adaptive QA assessment by combining structured models and LLMs.',
-          description: "",
+            },},{id: "projects-adaptive-skill-assessments-with-ai-and-expert-judgment",
+          title: 'Adaptive skill assessments with AI and expert judgment',
+          description: "Combining structured student models with LLMs to help experts run fair, informative oral skill assessments.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_personalized_adaptive_qa_assessment/";
             },},{id: "projects-improving-ai-models-by-labeling-and-learning-from-implicit-behavior-patterns",
