@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>PhD candidate, University of Michigan</a>. Go Blue!
+subtitle: <a href='#'>Senior Applied Scientist, Microsoft.</a>
 
 profile:
   align: right
